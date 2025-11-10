@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Places Near Shahristan</title>
+  <style>
+    body {
+      font-family: "Inter", Arial, sans-serif;
+      background-color: #fafafa;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #222;
+      color: #fff;
+      padding: 1.5rem 1rem;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.8rem;
+      letter-spacing: 0.5px;
+    }
+
+    main {
+      max-width: 700px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .filter-buttons {
+      text-align: center;
+      margin-bottom: 1.8rem;
+    }
+
+    .filter-buttons button {
+      background-color: #0078ff;
+      border: none;
+      color: white;
+      padding: 10px 18px;
+      margin: 0 8px 12px 8px;
+      border-radius: 6px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .filter-buttons button:hover,
+    .filter-buttons button.active {
+      background-color: #005bb5;
+    }
+
+    .place {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 1.2rem 1.5rem;
+      margin-bottom: 1.2rem;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    .place h2 {
+      margin: 0 0 0.5rem 0;
+      font-size: 1.2rem;
+      color: #111;
+    }
+
+    .links a {
+      display: inline-block;
+      margin-right: 10px;
+      text-decoration: none;
+      color: #0078ff;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+
+    .drive-time {
+      font-weight: 600;
+      color: #555;
+      margin-top: 0.4rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: #777;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>📍 Places Near Shahristan</h1>
+  <p>Explore cafes and restaurants within 5–15 minutes drive</p>
+</header>
+
+<main>
+  <div class="filter-buttons">
+    <button class="filter-btn active" data-max-time="1000">Show All</button>
+    <button class="filter-btn" data-max-time="5">Under 5 minutes</button>
+    <button class="filter-btn" data-max-time="10">Under 10 minutes</button>
+    <button class="filter-btn" data-max-time="14">Under 14 minutes</button>
+  </div>
+
+  <div class="place" data-time="5">
+    <h2>1. Tal</h2>
+    <div class="links">
+      <a href="https://www.instagram.com/tal.restaurant?igsh=c2oza2kyeTI3bXg1" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://2gis.kz/almaty/geo/70000001082899580" target="_blank" rel="noopener noreferrer">2GIS</a>
+    </div>
+    <div class="drive-time">🚗 ~5 minutes</div>
+  </div>
+
+  <div class="place" data-time="10">
+    <h2>2. Mercado Wine Bar & Deli</h2>
+    <div class="links">
+      <a href="https://www.instagram.com/mercado_kz?igsh=dzR3cW83ODdqenpt" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://2gis.kz/almaty/geo/70000001046969369" target="_blank" rel="noopener noreferrer">2GIS</a>
+    </div>
+    <div class="drive-time">🚗 ~10 minutes</div>
+  </div>
+
+  <div class="place" data-time="10">
+    <h2>3. Aiora</h2>
+    <div class="links">
+      <a href="https://www.instagram.com/aiora.almaty?igsh=MWRyZHZnNzB6ODFuaQ==" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://2gis.kz/almaty/geo/70000001103627681" target="_blank" rel="noopener noreferrer">2GIS</a>
+    </div>
+    <div class="drive-time">🚗 ~10 minutes</div>
+  </div>
+
+  <div class="place" data-time="10">
+    <h2>4. Винтаж</h2>
+    <div class="links">
+      <a href="https://www.instagram.com/vintage.enoteca?igsh=MTZnMjdydmI4N2U1cQ==" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://2gis.kz/almaty/geo/70000001105033658" target="_blank" rel="noopener noreferrer">2GIS</a>
+    </div>
+    <div class="drive-time">🚗 ~10 minutes</div>
+  </div>
+
+  <div class="place" data-time="11">
+    <h2>5. Lavka by Proshenkov</h2>
+    <div class="links">
+      <a href="https://www.instagram.com/lavka.jent?igsh=MWpicWl6dWRtdGpzNg==" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://2gis.kz/almaty/geo/70000001099057435" target="_blank" rel="noopener noreferrer">2GIS</a>
+    </div>
+    <div class="drive-time">🚗 ~11 minutes</div>
+  </div>
+
+  <div class="place" data-time="11">
+    <h2>6. Alma (also Del Papa)</h2>
+    <div class="links">
+      <a href="https://www.instagram.com/cafe.alma_kz?igsh=MTk3dGxtN3MyYmwxbg==" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://2gis.kz/almaty/geo/70000001089104709" target="_blank" rel="noopener noreferrer">2GIS</a>
+    </div>
+    <div class="drive-time">🚗 ~11 minutes</div>
+  </div>
+
+  <div class="place" data-time="11">
+    <h2>7. Olly</h2>
+    <div class="links">
+      <a href="https://www.instagram.com/ollypub?igsh=MXU3dmtyY205dmVsMQ==" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://2gis.kz/almaty/geo/70000001092499535/76.891567,43.194984" target="_blank" rel="noopener noreferrer">2GIS</a>
+    </div>
+    <div class="drive-time">🚗 ~11 minutes</div>
+  </div>
+
+  <div class="place" data-time="11">
+    <h2>8. Mamma Mia</h2>
+    <div class="links">
+      <a href="https://www.instagram.com/mammamia_kz?igsh=enUwdjdsNnc1dWpk" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://2gis.kz/almaty/geo/70000001051280018" target="_blank" rel="noopener noreferrer">2GIS</a>
+    </div>
+    <div class="drive-time">🚗 ~11 minutes</div>
+  </div>
+
+  <div class="place" data-time="12">
+    <h2>9. Макаронная</h2>
+    <div class="links">
+      <a href="https://www.instagram.com/mercado_kz?igsh=dzR3cW83ODdqenpt" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://2gis.kz/almaty/geo/70000001095208587" target="_blank" rel="noopener noreferrer">2GIS</a>
+    </div>
+    <div class="drive-time">🚗 ~12 minutes</div>
+  </div>
+
+  <div class="place" data-time="14">
+    <h2>10. Amici</h2>
+    <div class="links">
+      <a href="https://www.instagram.com/amici.almaty?igsh=bG4yMGFpMjdydHZm" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://2gis.kz/almaty/geo/70000001081124129" target="_blank" rel="noopener noreferrer">2GIS</a>
+    </div>
+    <div class="drive-time">🚗 ~14 minutes</div>
+  </div>
+</main>
+
+<footer>
+  Made with ❤️ for Almaty explorers
+</footer>
+
+<script>
+  const buttons = document.querySelectorAll(".filter-btn");
+  const places = document.querySelectorAll(".place");
+
+  buttons.forEach(button => {
+    button.addEventListener("click", () => {
+      // Remove active class from all buttons and add to clicked button
+      buttons.forEach(btn => btn.classList.remove("active"));
+      button.classList.add("active");
+
+      const maxTime = Number(button.getAttribute("data-max-time"));
+
+      places.forEach(place => {
+        const time = Number(place.getAttribute("data-time"));
+        if (time <= maxTime) {
+          place.style.display = "block";
+        } else {
+          place.style.display = "none";
+        }
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
